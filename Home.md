@@ -5,27 +5,29 @@ Functionality:
 
 | XMILE | Vensim | pysd | meaning |
 |-------|--------|------|---------|
-| ABS   |        | abs  |
-| ARCCOS|        | np.arccos |
-| ARCSIN|        | np.arcsin |
-| ARCTAN|        | np.arctan |
-| COS   |        | np.cos |
-| EXP   |        | np.exp |
-| INF   |        | np.inf |
-| INT   |        | int  |
-| LN    |        | np.ln |
-| LOG10 |        | np.log10 |
-| MIN   |        | min  |
-| MAX   |        | max  |
-| PI    |        | np.pi|
-| SIN   |        | np.sin |
-| SQRT  |        | np.sqrt |
-| TAN   |        | np.tan |
-| EXPRND|        |      |
-| LOGNORMAL|        | np.random.lognormal |
+| ABS   | ABS    | abs  |
+| ARCCOS| ARCCOS | np.arccos |
+| ARCSIN| ARCSIN | np.arcsin |
+| ARCTAN| ARCTAN | np.arctan |
+| COS   | COS    | np.cos |
+| EXP   | EXP    | np.exp |
+| INF   | INF    | np.inf |
+| INT   | INTEGER | int  |
+| LN    | LN       | np.ln |
+| LOG10 | LOG10  | np.log10 |
+| MIN   | MIN    | min  |
+| MAX   | MAX    | max  |
+|       | MODULO | np.mod |
+| PI    | PI     | np.pi|
+| SIN   | SIN    | np.sin |
+| SQRT  | SQRT   | np.sqrt |
+| TAN   | TAN    | np.tan |
+| EXPRND| EXPRND | np.random.exponential |
+| LOGNORMAL| LOGNORMAL | np.random.lognormal |
 | NORMAL|        | np.random.normal |
-| POISSON|        | np.random.poisson |
-| RANDOM|        | np.random.rand |
+|        | RANDOM NORMAL | functions.bounded_normal |
+| POISSON| POISSON | np.random.poisson |
+| RANDOM| RANDOM UNIFORM | np.random.rand |
 | DELAY |        |      |
 | DELAY1|        |      |
 | DELAY3|        |      |
@@ -34,15 +36,22 @@ Functionality:
 | SMTH1 |        |      |
 | SMTHN |        |      |
 | TREND |        |      |
-| PULSE |        |      |
-| RAMP  |        |      |
-| STEP  |        |      |
+| PULSE | PULSE  | functions.pulse |
+|       | PULSE TRAIN | functions.pulse_train |
+| RAMP  | RAMP   | functions.ramp |
+| STEP  | STEP   | functions.step |
 | DT    |        |      |
 | STARTTIME|        |      |
 | STOPTIME|        |      |
 | TIME  |        |      |
 | INIT  |        |      |
-| IF_THEN_ELSE |      | functions.if_then_else |
+| IF_THEN_ELSE | IF THEN ELSE | functions.if_then_else |
+| =     | =      | ==   |
+| <=    | <=     | <=   |
+| <     | <      | <    |
+| >=    | >=     | >=   |
+| >     | >      | >    |
+| ^     | ^      | **   |
 
 
 Arrays, Queues
