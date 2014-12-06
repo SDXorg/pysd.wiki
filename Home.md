@@ -25,7 +25,7 @@ Functionality:
 | EXPRND| EXPRND | np.random.exponential |
 | LOGNORMAL| LOGNORMAL | np.random.lognormal |
 | NORMAL|        | np.random.normal |
-|        | RANDOM NORMAL | functions.bounded_normal |
+|        | RANDOM NORMAL | pysd.functions.bounded_normal |
 | POISSON| POISSON | np.random.poisson |
 | RANDOM| RANDOM UNIFORM | np.random.rand |
 | DELAY |        |      |
@@ -36,16 +36,16 @@ Functionality:
 | SMTH1 |        |      |
 | SMTHN |        |      |
 | TREND |        |      |
-| PULSE | PULSE  | functions.pulse |
-|       | PULSE TRAIN | functions.pulse_train |
-| RAMP  | RAMP   | functions.ramp |
-| STEP  | STEP   | functions.step |
+| PULSE | PULSE  | pysd.functions.pulse |
+|       | PULSE TRAIN | pysd.functions.pulse_train |
+| RAMP  | RAMP   | pysd.functions.ramp |
+| STEP  | STEP   | pysd.functions.step |
 | DT    |        |      |
 | STARTTIME|        |      |
 | STOPTIME|        |      |
 | TIME  |        |      |
 | INIT  |        |      |
-| IF_THEN_ELSE | IF THEN ELSE | functions.if_then_else |
+| IF_THEN_ELSE | IF THEN ELSE | pysd.functions.if_then_else |
 | =     | =      | ==   |
 | <=    | <=     | <=   |
 | <     | <      | <    |
@@ -54,4 +54,4 @@ Functionality:
 | ^     | ^      | **   |
 
 
-Arrays, Queues not yet implemented
+Arrays, Queues, subscripts, etc. not yet implemented
